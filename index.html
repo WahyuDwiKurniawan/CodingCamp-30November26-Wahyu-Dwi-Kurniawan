@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card hero" aria-label="Time and greeting">
+      <button id="themeBtn" class="ghost theme" type="button" aria-label="Toggle dark mode">Dark mode</button>
+      <p id="time" class="clock">00:00:00</p>
+      <p id="date" class="date"></p>
+      <h1 id="greeting" class="greeting">Good Morning</h1>
+      <form id="nameForm" class="inline">
+        <input id="nameInput" type="text" maxlength="30" placeholder="Your name" aria-label="Your name">
+        <button type="submit" class="ghost">Save name</button>
+      </form>
+    </section>
+
+    <section class="card" aria-label="Focus timer">
+      <h2>Focus Timer</h2>
+      <p id="timer" class="timer" aria-live="off">25:00</p>
+      <div class="row center">
+        <button id="startBtn" type="button">Start</button>
+        <button id="stopBtn" type="button" class="ghost">Stop</button>
+        <button id="resetBtn" type="button" class="ghost">Reset</button>
+      </div>
+      <p id="timerMsg" class="msg" role="status"></p>
+    </section>
+
+    <section class="card" aria-label="Tasks">
+      <h2>Tasks</h2>
+      <form id="taskForm" class="inline">
+        <input id="taskInput" type="text" maxlength="120" placeholder="Add a new task" aria-label="New task" required>
+        <button type="submit">Add</button>
+      </form>
+      <p id="taskMsg" class="msg" role="status"></p>
+      <ul id="taskList" class="tasks"></ul>
+    </section>
+
+    <section class="card wide" aria-label="Quick links">
+      <h2>Quick Links</h2>
+      <form id="linkForm" class="inline">
+        <input id="linkName" type="text" maxlength="20" placeholder="Link name" aria-label="Link name" required>
+        <input id="linkUrl" type="text" placeholder="URL, for example github.com" aria-label="Link URL" required>
+        <button type="submit">Add link</button>
+      </form>
+      <p id="linkMsg" class="msg" role="status"></p>
+      <div id="linkList" class="links"></div>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
